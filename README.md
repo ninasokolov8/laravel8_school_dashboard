@@ -125,7 +125,7 @@ ENJOY!
 <!-- CONTACT -->
 ## Contact
 
-Nina Tobolkin -  sokolov8nina@gmail.com
+Nina Sokolov -  sokolov8nina@gmail.com
 
 
 
